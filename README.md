@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Flask-2.0+-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
   <img src="https://img.shields.io/badge/scikit--learn-0.24+-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/Status-Portfolio%20Project-blue?style=for-the-badge" alt="Status">
 </p>
 
 ---
@@ -241,7 +241,6 @@ This is a strong portfolio project, but there's always room for growth:
 
 ---
 
+## Author
 
-
-
-
+Developed by [Shada Khaled](https://github.com/shadaneutron).
